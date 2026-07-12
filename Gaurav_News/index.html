@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse — Trending news from around the world</title>
+    <meta
+      name="description"
+      content="Pulse aggregates trending headlines across business, tech, sports, health, science and entertainment from global sources."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="logo">
+          <div class="logo-mark">P</div>
+          <span class="logo-text">Pulse</span>
+        </div>
+
+        <input
+          id="search"
+          type="search"
+          placeholder="Search headlines…"
+          class="search"
+        />
+
+        <button id="refresh" class="btn-refresh">Refresh</button>
+      </div>
+
+      <nav id="categories" class="categories"></nav>
+    </header>
+
+    <section class="scores-section">
+      <div class="scores-inner">
+        <div id="scores-ticker"></div>
+      </div>
+    </section>
+
+    <main class="container">
+      <div class="section-heading">
+        <h1 id="category-title" class="page-title">Top Stories</h1>
+        <span id="date-label" class="date-label"></span>
+      </div>
+
+      <div id="content"></div>
+    </main>
+
+    <footer class="site-footer">
+      Pulse · Trending news, all in one place · Powered by NewsAPI
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
